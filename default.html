@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>{{ page.title | default: site.title }}</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="/assets/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1><a href="/">{{ site.title }}</a></h1>
+      <p>{{ site.description }}</p>
+      <nav>
+        <a href="/">Home</a> |
+        <a href="/news/">News</a> |
+        <a href="/deep/">Deep Physics</a> |
+        <a href="/wallpapers/">Wallpapers</a> |
+        <a href="/about/">About</a>
+      </nav>
+    </header>
+    <main>
+      {{ content }}
+    </main>
+    <footer>
+      <p>© {{ site.time | date: "%Y" }} {{ site.title }} • Built with ♥ and Jekyll</p>
+    </footer>
+  </body>
+</html>
